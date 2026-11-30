@@ -1,0 +1,69 @@
+<title>Delícias Gourmet</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@700&family=Great+Vibes&family=Nunito:wght@400;600;700;800&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/loja.css">
+<link rel="stylesheet" href="css/admin.css">
+<div id="site">
+<div class="dots" id="dots" aria-hidden="true"></div>
+<header>
+  <div class="container navigation">
+    <a class="brand" href="#inicio" data-go="home"><img src="assets/logo.png" alt="Delícias Gourmet"></a>
+    <nav aria-label="Navegação principal">
+      <a href="#inicio" data-go="home">Início</a>
+      <a href="#cardapio" data-go="menu">Cardápio</a>
+      <a href="#sobre" data-go="about">Sobre Nós</a>
+      <button class="nav-link" type="button" id="open-hours">Horários</button>
+      <a href="#contato" data-go="contact">Contato</a>
+      <a class="button gold" href="#carrinho" data-go="cart" id="cart-link">Carrinho (0)</a>
+    </nav>
+  </div>
+</header>
+<main id="inicio">
+  <div id="home">
+    <section class="section container" id="destaques"><div id="featured"></div></section>
+    <section class="section container" id="cardapio">
+      <div class="title-lines" aria-hidden="true"><span></span><span></span><span></span></div>
+      <h2>Cardápio</h2>
+      <div id="menu"></div>
+    </section>
+    <section class="section container about" id="sobre">
+      <div>
+        <h2>Sobre Nós</h2>
+        <p>A Delícias Gourmet iniciou a sua trajetória nas feiras do produtor, oferecendo doces e salgados confecionados com dedicação e elevada qualidade. Em 2016, a marca deu um grande passo com a aquisição do seu primeiro food truck, levando os seus produtos a eventos em Toledo e várias cidades da região, como Cascavel, Palotina e Marechal Cândido Rondon.</p>
+        <p>Após uma pausa no final de 2019 e uma passagem pelo Mato Grosso a partir de 2020, a Delícias Gourmet retomou as suas atividades com o food truck em 2025, estabelecendo-se num ponto fixo no Biopark.</p>
+        <p>Atualmente, oferecemos uma ampla variedade de produtos preparados na hora: shawarmas, crepes franceses, churros, pastéis, cafés e diversos doces, além de novidades constantes lançadas especialmente para os nossos clientes.</p>
+      </div>
+      <img src="assets/food-truck.jpg" alt="Food truck da Delícias Gourmet">
+    </section>
+  </div>
+  <div id="cartview" class="container cart-page" hidden>
+    <div class="cart-panel" id="cartpanel"></div>
+  </div>
+</main>
+<div class="footer-reveal" id="footrev">
+  <footer id="contato">
+    <div class="container">
+      <span class="name">Delícias Gourmet</span>
+      <p>Biopark — Toledo e região</p>
+      <p>Contato e WhatsApp: inserir os dados oficiais da empresa.</p>
+      <p><a href="#admin" id="open-admin" class="admin-link">Área administrativa</a></p>
+    </div>
+  </footer>
+</div>
+<dialog id="dlg-addon" class="bubble" aria-labelledby="addon-title"></dialog>
+<dialog id="dlg-hours" aria-labelledby="hours-title"></dialog>
+</div>
+<div id="admin" hidden><div id="admin-root"></div><dialog id="adlg" class="picker"></dialog></div>
+<div class="status" id="toast" role="status" aria-live="polite"></div>
+<script src="js/dados.js"></script>
+<script src="js/loja.js"></script>
+<script src="js/admin-core.js"></script>
+<script src="js/demo-pedidos.js"></script>
+<script src="js/pedidos.js"></script>
+<script src="js/empresa.js"></script>
+<script src="js/categorias.js"></script>
+<script src="js/produtos.js"></script>
+<script src="js/administrativo.js"></script>
+<script src="js/main.js"></script>
